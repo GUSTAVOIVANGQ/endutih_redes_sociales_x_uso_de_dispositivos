@@ -1,0 +1,112 @@
+﻿anio,seccion,pregunta_codigo,pregunta_texto,opcion_codigo,opcion,personas_estimadas,porcentaje,base_estimada
+2015,VII,7.16,¿Qué redes sociales utiliza?,1,Facebook,176371,0.16,106986366
+2015,VII,7.16,¿Qué redes sociales utiliza?,3,Instagram,34134,0.03,106986366
+2015,VII,7.16,¿Qué redes sociales utiliza?,4,LinkedIn,63323,0.06,106986366
+2015,VII,7.16,¿Qué redes sociales utiliza?,2,X (Twitter),77977,0.07,106986366
+2016,VII,7.16,¿Qué redes sociales utiliza?,1,Facebook,251546,0.23,108405171
+2016,VII,7.16,¿Qué redes sociales utiliza?,3,Instagram,27392,0.03,108405171
+2016,VII,7.16,¿Qué redes sociales utiliza?,4,LinkedIn,80607,0.07,108405171
+2016,VII,7.16,¿Qué redes sociales utiliza?,2,X (Twitter),68635,0.06,108405171
+2017,VII,7.16,¿Qué redes sociales utiliza?,1,Facebook,13227810,11.99,110322121
+2017,VII,7.16,¿Qué redes sociales utiliza?,3,Instagram,27552516,24.97,110322121
+2017,VII,7.16,¿Qué redes sociales utiliza?,4,LinkedIn,37842057,34.3,110322121
+2017,VII,7.16,¿Qué redes sociales utiliza?,8,Pinterest,36072,0.03,110322121
+2017,VII,7.16,¿Qué redes sociales utiliza?,5,Snapchat,2515092,2.28,110322121
+2017,VII,7.16,¿Qué redes sociales utiliza?,6,WhatsApp,2383255,2.16,110322121
+2017,VII,7.16,¿Qué redes sociales utiliza?,2,X (Twitter),17437009,15.81,110322121
+2017,VII,7.16,¿Qué redes sociales utiliza?,7,YouTube,13466855,12.21,110322121
+2018,VII,7.16,¿Qué redes sociales utiliza?,1,Facebook,12142851,10.88,111626480
+2018,VII,7.16,¿Qué redes sociales utiliza?,3,Instagram,28654821,25.67,111626480
+2018,VII,7.16,¿Qué redes sociales utiliza?,4,LinkedIn,37847165,33.91,111626480
+2018,VII,7.16,¿Qué redes sociales utiliza?,8,Pinterest,6526,0.01,111626480
+2018,VII,7.16,¿Qué redes sociales utiliza?,5,Snapchat,3277479,2.94,111626480
+2018,VII,7.16,¿Qué redes sociales utiliza?,6,WhatsApp,3030762,2.72,111626480
+2018,VII,7.16,¿Qué redes sociales utiliza?,2,X (Twitter),18586366,16.65,111626480
+2018,VII,7.16,¿Qué redes sociales utiliza?,7,YouTube,16294900,14.6,111626480
+2019,VII,7.16,¿Qué redes sociales utiliza?,1,Facebook,10313540,9.03,114156315
+2019,VII,7.16,¿Qué redes sociales utiliza?,3,Instagram,30743109,26.93,114156315
+2019,VII,7.16,¿Qué redes sociales utiliza?,4,LinkedIn,39712013,34.79,114156315
+2019,VII,7.16,¿Qué redes sociales utiliza?,8,Pinterest,10195,0.01,114156315
+2019,VII,7.16,¿Qué redes sociales utiliza?,5,Snapchat,3165939,2.77,114156315
+2019,VII,7.16,¿Qué redes sociales utiliza?,6,WhatsApp,2448936,2.15,114156315
+2019,VII,7.16,¿Qué redes sociales utiliza?,2,X (Twitter),20007465,17.53,114156315
+2019,VII,7.16,¿Qué redes sociales utiliza?,7,YouTube,16174490,14.17,114156315
+2021,VII,7.16,¿Qué redes sociales utiliza?,1,Facebook,8441784,7.21,117104776
+2021,VII,7.16,¿Qué redes sociales utiliza?,3,Instagram,31491466,26.89,117104776
+2021,VII,7.16,¿Qué redes sociales utiliza?,4,LinkedIn,38857352,33.18,117104776
+2021,VII,7.16,¿Qué redes sociales utiliza?,8,Pinterest,0,0.0,117104776
+2021,VII,7.16,¿Qué redes sociales utiliza?,5,Snapchat,3726782,3.18,117104776
+2021,VII,7.16,¿Qué redes sociales utiliza?,6,WhatsApp,2538511,2.17,117104776
+2021,VII,7.16,¿Qué redes sociales utiliza?,2,X (Twitter),17569836,15.0,117104776
+2021,VII,7.16,¿Qué redes sociales utiliza?,7,YouTube,16760969,14.31,117104776
+2022,VII,7.16,¿Qué redes sociales utiliza?,1,Facebook,8791289,7.43,118339427
+2022,VII,7.16,¿Qué redes sociales utiliza?,3,Instagram,31092012,26.27,118339427
+2022,VII,7.16,¿Qué redes sociales utiliza?,4,LinkedIn,38481875,32.52,118339427
+2022,VII,7.16,¿Qué redes sociales utiliza?,8,Pinterest,5681,0.0,118339427
+2022,VII,7.16,¿Qué redes sociales utiliza?,5,Snapchat,4555824,3.85,118339427
+2022,VII,7.16,¿Qué redes sociales utiliza?,6,WhatsApp,3117978,2.63,118339427
+2022,VII,7.16,¿Qué redes sociales utiliza?,2,X (Twitter),18392348,15.54,118339427
+2022,VII,7.16,¿Qué redes sociales utiliza?,7,YouTube,21401476,18.08,118339427
+2023,IX,9.1,Uso de dispositivos inteligentes (IoT) en el hogar,9,Automóvil o camioneta,944929,0.79,119497758
+2023,IX,9.1,Uso de dispositivos inteligentes (IoT) en el hogar,1,Bocina o asistente del hogar,18118420,15.16,119497758
+2023,IX,9.1,Uso de dispositivos inteligentes (IoT) en el hogar,6,Conexión eléctrica (enchufes inteligentes),1649967,1.38,119497758
+2023,IX,9.1,Uso de dispositivos inteligentes (IoT) en el hogar,8,"Dispositivos de entretenimiento (Smart TV, DVD, Blu-ray)",19635639,16.43,119497758
+2023,IX,9.1,Uso de dispositivos inteligentes (IoT) en el hogar,7,Electrodomésticos inteligentes,1653564,1.38,119497758
+2023,IX,9.1,Uso de dispositivos inteligentes (IoT) en el hogar,5,Luces o interruptores,3259488,2.73,119497758
+2023,IX,9.1,Uso de dispositivos inteligentes (IoT) en el hogar,10,Otros dispositivos,57355,0.05,119497758
+2023,IX,9.1,Uso de dispositivos inteligentes (IoT) en el hogar,3,Puertas o ventanas con cerrado digital,1210877,1.01,119497758
+2023,IX,9.1,Uso de dispositivos inteligentes (IoT) en el hogar,2,Sistemas de video vigilancia,6920955,5.79,119497758
+2023,IX,9.1,Uso de dispositivos inteligentes (IoT) en el hogar,4,Termostato o dispositivos de ahorro de energía eléctrica,853368,0.71,119497758
+2023,VII,7.16,¿Qué redes sociales utiliza?,1,Facebook,70701894,59.17,119497758
+2023,VII,7.16,¿Qué redes sociales utiliza?,3,Instagram,31453310,26.32,119497758
+2023,VII,7.16,¿Qué redes sociales utiliza?,4,LinkedIn,1003172,0.84,119497758
+2023,VII,7.16,¿Qué redes sociales utiliza?,9,Messenger,25631268,21.45,119497758
+2023,VII,7.16,¿Qué redes sociales utiliza?,11,Otras redes,930908,0.78,119497758
+2023,VII,7.16,¿Qué redes sociales utiliza?,8,Pinterest,2635221,2.21,119497758
+2023,VII,7.16,¿Qué redes sociales utiliza?,5,Snapchat,3010466,2.52,119497758
+2023,VII,7.16,¿Qué redes sociales utiliza?,10,TikTok,22233837,18.61,119497758
+2023,VII,7.16,¿Qué redes sociales utiliza?,6,WhatsApp,82479101,69.02,119497758
+2023,VII,7.16,¿Qué redes sociales utiliza?,2,X (Twitter),9748914,8.16,119497758
+2023,VII,7.16,¿Qué redes sociales utiliza?,7,YouTube,33896210,28.37,119497758
+2024,IX,9.1,Uso de dispositivos inteligentes (IoT) en el hogar,9,Automóvil o camioneta,1350172,1.12,120604797
+2024,IX,9.1,Uso de dispositivos inteligentes (IoT) en el hogar,1,Bocina o asistente del hogar,22534519,18.68,120604797
+2024,IX,9.1,Uso de dispositivos inteligentes (IoT) en el hogar,6,Conexión eléctrica (enchufes inteligentes),2371792,1.97,120604797
+2024,IX,9.1,Uso de dispositivos inteligentes (IoT) en el hogar,8,"Dispositivos de entretenimiento (Smart TV, DVD, Blu-ray)",24079576,19.97,120604797
+2024,IX,9.1,Uso de dispositivos inteligentes (IoT) en el hogar,7,Electrodomésticos inteligentes,2223209,1.84,120604797
+2024,IX,9.1,Uso de dispositivos inteligentes (IoT) en el hogar,5,Luces o interruptores,4105433,3.4,120604797
+2024,IX,9.1,Uso de dispositivos inteligentes (IoT) en el hogar,10,Otros dispositivos,20434,0.02,120604797
+2024,IX,9.1,Uso de dispositivos inteligentes (IoT) en el hogar,3,Puertas o ventanas con cerrado digital,1586477,1.32,120604797
+2024,IX,9.1,Uso de dispositivos inteligentes (IoT) en el hogar,2,Sistemas de video vigilancia,9472644,7.85,120604797
+2024,IX,9.1,Uso de dispositivos inteligentes (IoT) en el hogar,4,Termostato o dispositivos de ahorro de energía eléctrica,949017,0.79,120604797
+2024,VII,7.16,¿Qué redes sociales utiliza?,1,Facebook,71202479,59.04,120604797
+2024,VII,7.16,¿Qué redes sociales utiliza?,3,Instagram,33799955,28.03,120604797
+2024,VII,7.16,¿Qué redes sociales utiliza?,4,LinkedIn,1012092,0.84,120604797
+2024,VII,7.16,¿Qué redes sociales utiliza?,9,Messenger,21695305,17.99,120604797
+2024,VII,7.16,¿Qué redes sociales utiliza?,11,Otras redes,865697,0.72,120604797
+2024,VII,7.16,¿Qué redes sociales utiliza?,8,Pinterest,2465568,2.04,120604797
+2024,VII,7.16,¿Qué redes sociales utiliza?,5,Snapchat,2527340,2.1,120604797
+2024,VII,7.16,¿Qué redes sociales utiliza?,10,TikTok,26424028,21.91,120604797
+2024,VII,7.16,¿Qué redes sociales utiliza?,6,WhatsApp,82275957,68.22,120604797
+2024,VII,7.16,¿Qué redes sociales utiliza?,2,X (Twitter),7564371,6.27,120604797
+2024,VII,7.16,¿Qué redes sociales utiliza?,7,YouTube,32723554,27.13,120604797
+2025,IX,9.1,Uso de dispositivos inteligentes (IoT) en el hogar,9,Automóvil o camioneta,1977601,1.62,121906757
+2025,IX,9.1,Uso de dispositivos inteligentes (IoT) en el hogar,1,Bocina o asistente del hogar,25345344,20.79,121906757
+2025,IX,9.1,Uso de dispositivos inteligentes (IoT) en el hogar,6,Conexión eléctrica (enchufes inteligentes),2790167,2.29,121906757
+2025,IX,9.1,Uso de dispositivos inteligentes (IoT) en el hogar,8,"Dispositivos de entretenimiento (Smart TV, DVD, Blu-ray)",23936102,19.63,121906757
+2025,IX,9.1,Uso de dispositivos inteligentes (IoT) en el hogar,7,Electrodomésticos inteligentes,3320140,2.72,121906757
+2025,IX,9.1,Uso de dispositivos inteligentes (IoT) en el hogar,5,Luces o interruptores,4826990,3.96,121906757
+2025,IX,9.1,Uso de dispositivos inteligentes (IoT) en el hogar,10,Otros dispositivos,15517,0.01,121906757
+2025,IX,9.1,Uso de dispositivos inteligentes (IoT) en el hogar,3,Puertas o ventanas con cerrado digital,1906409,1.56,121906757
+2025,IX,9.1,Uso de dispositivos inteligentes (IoT) en el hogar,2,Sistemas de video vigilancia,13748111,11.28,121906757
+2025,IX,9.1,Uso de dispositivos inteligentes (IoT) en el hogar,4,Termostato o dispositivos de ahorro de energía eléctrica,1071084,0.88,121906757
+2025,VII,7.16,¿Qué redes sociales utiliza?,1,Facebook,71483056,58.64,121906757
+2025,VII,7.16,¿Qué redes sociales utiliza?,3,Instagram,36333218,29.8,121906757
+2025,VII,7.16,¿Qué redes sociales utiliza?,4,LinkedIn,1216096,1.0,121906757
+2025,VII,7.16,¿Qué redes sociales utiliza?,9,Messenger,19384023,15.9,121906757
+2025,VII,7.16,¿Qué redes sociales utiliza?,11,Otras redes,671135,0.55,121906757
+2025,VII,7.16,¿Qué redes sociales utiliza?,8,Pinterest,3145367,2.58,121906757
+2025,VII,7.16,¿Qué redes sociales utiliza?,5,Snapchat,2189696,1.8,121906757
+2025,VII,7.16,¿Qué redes sociales utiliza?,10,TikTok,35716972,29.3,121906757
+2025,VII,7.16,¿Qué redes sociales utiliza?,6,WhatsApp,84422658,69.25,121906757
+2025,VII,7.16,¿Qué redes sociales utiliza?,2,X (Twitter),5780687,4.74,121906757
+2025,VII,7.16,¿Qué redes sociales utiliza?,7,YouTube,36837984,30.22,121906757

@@ -1,0 +1,59 @@
+﻿anio,indicador,variable_microdatos,calculado_microdatos,publicado_inegi,diferencia,diferencia_pct,estado,archivo_zip
+2015,Personas que acceden/usan redes sociales,P7_8_17,45067877,,,,sin_referencia,dutih2015_bd_dbf.zip
+2015,Personas usuarias de internet,P7_1,61358202,,,,sin_referencia,dutih2015_bd_dbf.zip
+2016,Personas que acceden/usan redes sociales,P7_8_17,48796253,,,,sin_referencia,dutih2016_bd_dbf.zip
+2016,Personas usuarias de internet,P7_1,64361129,,,,sin_referencia,dutih2016_bd_dbf.zip
+2017,Personas que acceden/usan redes sociales,P7_12,53803181,,,,sin_referencia,dutih2017_bd_dbf.zip
+2017,Personas usuarias de internet,P7_1,70289609,,,,sin_referencia,dutih2017_bd_dbf.zip
+2018,Personas que acceden/usan redes sociales,P7_13,56910783,,,,sin_referencia,dutih2018_bd_dbf.zip
+2018,Personas usuarias de internet,P7_1,73142199,,,,sin_referencia,dutih2018_bd_dbf.zip
+2019,Personas que acceden/usan redes sociales,P7_13,69723042,,,,sin_referencia,dutih2019_bd_dbf.zip
+2019,Personas usuarias de internet,P7_1,79489450,,,,sin_referencia,dutih2019_bd_dbf.zip
+2020,Personas que acceden/usan redes sociales,P7_13,73797066,,,,sin_referencia,dutih2020_bd_dbf.zip
+2020,Personas usuarias de internet,P7_1,82978847,,,,sin_referencia,dutih2020_bd_dbf.zip
+2021,Personas que acceden/usan redes sociales,P7_13,79508252,,,,sin_referencia,dutih2021_bd_dbf.zip
+2021,Personas usuarias de internet,P7_1,88562249,,,,sin_referencia,dutih2021_bd_dbf.zip
+2022,Personas que acceden/usan redes sociales,P7_13,84282886,,,,sin_referencia,endutih2022_bd_dbf.zip
+2022,Personas usuarias de internet,P7_1,93052870,,,,sin_referencia,endutih2022_bd_dbf.zip
+2023,IoT: Automóvil o camioneta,P9_1_9,944929,,,,sin_referencia,endutih2023_bd_dbf.zip
+2023,IoT: Bocina o asistente del hogar,P9_1_1,18118420,,,,sin_referencia,endutih2023_bd_dbf.zip
+2023,IoT: Conexión eléctrica,P9_1_6,1649967,,,,sin_referencia,endutih2023_bd_dbf.zip
+2023,IoT: Dispositivos de entretenimiento,P9_1_8,19635639,,,,sin_referencia,endutih2023_bd_dbf.zip
+2023,IoT: Electrodomésticos,P9_1_7,1653564,,,,sin_referencia,endutih2023_bd_dbf.zip
+2023,IoT: Luces o interruptores,P9_1_5,3259488,,,,sin_referencia,endutih2023_bd_dbf.zip
+2023,IoT: Otros,P9_1_10,57355,,,,sin_referencia,endutih2023_bd_dbf.zip
+2023,IoT: Puertas o ventanas con cerrado digital,P9_1_3,1210877,,,,sin_referencia,endutih2023_bd_dbf.zip
+2023,IoT: Sistemas de video vigilancia,P9_1_2,6920955,,,,sin_referencia,endutih2023_bd_dbf.zip
+2023,IoT: Termostato o dispositivos de ahorro de energía eléctrica,P9_1_4,853368,,,,sin_referencia,endutih2023_bd_dbf.zip
+2023,Personas que acceden/usan redes sociales,P7_15,88788557,,,,sin_referencia,endutih2023_bd_dbf.zip
+2023,Personas que usan al menos un dispositivo inteligente,ANY(P9_1_1:P9_1_10),32963585,,,,sin_referencia,endutih2023_bd_dbf.zip
+2023,Personas usuarias de internet,P7_1,97012089,,,,sin_referencia,endutih2023_bd_dbf.zip
+2023,Población de 6 años y más,FAC_PER,119497758,,,,sin_referencia,endutih2023_bd_dbf.zip
+2024,IoT: Automóvil o camioneta,P9_1_9,1350172,,,,sin_referencia,endutih2024_bd_dbf.zip
+2024,IoT: Bocina o asistente del hogar,P9_1_1,22534519,,,,sin_referencia,endutih2024_bd_dbf.zip
+2024,IoT: Conexión eléctrica,P9_1_6,2371792,,,,sin_referencia,endutih2024_bd_dbf.zip
+2024,IoT: Dispositivos de entretenimiento,P9_1_8,24079576,,,,sin_referencia,endutih2024_bd_dbf.zip
+2024,IoT: Electrodomésticos,P9_1_7,2223209,,,,sin_referencia,endutih2024_bd_dbf.zip
+2024,IoT: Luces o interruptores,P9_1_5,4105433,,,,sin_referencia,endutih2024_bd_dbf.zip
+2024,IoT: Otros,P9_1_10,20434,,,,sin_referencia,endutih2024_bd_dbf.zip
+2024,IoT: Puertas o ventanas con cerrado digital,P9_1_3,1586477,,,,sin_referencia,endutih2024_bd_dbf.zip
+2024,IoT: Sistemas de video vigilancia,P9_1_2,9472644,,,,sin_referencia,endutih2024_bd_dbf.zip
+2024,IoT: Termostato o dispositivos de ahorro de energía eléctrica,P9_1_4,949017,,,,sin_referencia,endutih2024_bd_dbf.zip
+2024,Personas que acceden/usan redes sociales,P7_15,90672837,,,,sin_referencia,endutih2024_bd_dbf.zip
+2024,Personas que usan al menos un dispositivo inteligente,ANY(P9_1_1:P9_1_10),40592764,,,,sin_referencia,endutih2024_bd_dbf.zip
+2024,Personas usuarias de internet,P7_1,100249527,,,,sin_referencia,endutih2024_bd_dbf.zip
+2024,Población de 6 años y más,FAC_PER,120604797,,,,sin_referencia,endutih2024_bd_dbf.zip
+2025,IoT: Automóvil o camioneta,P9_1_9,1977601,,,,sin_referencia,endutih2025_bd_dbf.zip
+2025,IoT: Bocina o asistente del hogar,P9_1_1,25345344,,,,sin_referencia,endutih2025_bd_dbf.zip
+2025,IoT: Conexión eléctrica,P9_1_6,2790167,,,,sin_referencia,endutih2025_bd_dbf.zip
+2025,IoT: Dispositivos de entretenimiento,P9_1_8,23936102,,,,sin_referencia,endutih2025_bd_dbf.zip
+2025,IoT: Electrodomésticos,P9_1_7,3320140,,,,sin_referencia,endutih2025_bd_dbf.zip
+2025,IoT: Luces o interruptores,P9_1_5,4826990,,,,sin_referencia,endutih2025_bd_dbf.zip
+2025,IoT: Otros,P9_1_10,15517,,,,sin_referencia,endutih2025_bd_dbf.zip
+2025,IoT: Puertas o ventanas con cerrado digital,P9_1_3,1906409,,,,sin_referencia,endutih2025_bd_dbf.zip
+2025,IoT: Sistemas de video vigilancia,P9_1_2,13748111,,,,sin_referencia,endutih2025_bd_dbf.zip
+2025,IoT: Termostato o dispositivos de ahorro de energía eléctrica,P9_1_4,1071084,,,,sin_referencia,endutih2025_bd_dbf.zip
+2025,Personas que acceden/usan redes sociales,P7_15,93532190,,,,sin_referencia,endutih2025_bd_dbf.zip
+2025,Personas que usan al menos un dispositivo inteligente,ANY(P9_1_1:P9_1_10),44867547,,,,sin_referencia,endutih2025_bd_dbf.zip
+2025,Personas usuarias de internet,P7_1,104903990,,,,sin_referencia,endutih2025_bd_dbf.zip
+2025,Población de 6 años y más,FAC_PER,121906757,,,,sin_referencia,endutih2025_bd_dbf.zip
