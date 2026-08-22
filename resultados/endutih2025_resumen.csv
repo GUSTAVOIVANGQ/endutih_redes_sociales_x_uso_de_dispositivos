@@ -1,0 +1,13 @@
+﻿seccion,metrica,valor,referencia_inegi,diferencia,diferencia_pct
+control_oficial,total_personas_usuarias,103188120,103188120,0,0.0
+control_oficial,solo_celular_comun,3028917,3028917,0,0.0
+control_oficial,solo_smartphone,100048529,100048529,0,0.0
+control_oficial,ambos_tipos,110674,110674,0,0.0
+proxy_hogar,personas_6mas_en_hogares_con_celular,117723363,103188120,14535243,14.0862
+proxy_hogar,personas_proxy_min_personas_celulares,97976059,103188120,-5212061,-5.051
+proxy_hogar,celulares_disponibles_en_hogares,100872325,,,
+diagnostico_muestra,hogares_con_celular,54972,,,
+diagnostico_muestra,hogares_sin_celular,2838,,,
+diagnostico_muestra,hogares_cantidad_celular_faltante,0,,,
+diagnostico_muestra,hogares_con_mas_celulares_que_personas_6mas,2800,,,
+diagnostico_muestra,personas_muestra_6mas_contadas,176466,,,

@@ -1,0 +1,7 @@
+﻿metrica,valor,interpretacion
+Total oficial INEGI de personas usuarias,103188120,Debe coincidir exactamente con el tabulado
+Celulares disponibles expandidos,100872325,"Equipos, no personas ni SIM"
+Proxy personas con celular,97976059,"min(personas 6+, celulares)"
+Hogares de la muestra con celular,54972,Registros de hogar
+Hogares de la muestra sin celular,2838,Registros de hogar
+Hogares con más celulares que personas 6+,2800,Posible señal de múltiples equipos
